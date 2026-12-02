@@ -43,7 +43,7 @@
   "devDependencies": {
     "@bifravst/object-to-env": "8.0.1",
     "@coderbyheart/oxlint-config": "1.0.1",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/config-conventional": "21.3.0",
     "@playwright/test": "1.65.1",
     "@testing-library/react": "16.3.3",
     "@types/feather-icons": "4.29.4",
@@ -54,7 +54,7 @@
     "@typescript/native": "npm:typescript@7.0.2",
     "@vitejs/plugin-react": "6.3.0",
     "check-node-version": "4.2.1",
-    "commitlint": "21.2.4",
+    "commitlint": "21.3.0",
     "handlebars": "4.7.10",
     "husky": "9.1.7",
     "identity-obj-proxy": "3.0.0",
