@@ -44,7 +44,7 @@
     "@bifravst/object-to-env": "8.0.1",
     "@coderbyheart/oxlint-config": "1.0.1",
     "@commitlint/config-conventional": "21.3.0",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@testing-library/react": "16.3.3",
     "@types/feather-icons": "4.29.4",
     "@types/node": "26.6.11",
