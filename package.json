@@ -60,7 +60,7 @@
     "identity-obj-proxy": "3.0.0",
     "jsdom": "31.0.1",
     "lint-staged": "17.7.0",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "oxlint": "1.96.0",
     "sinon": "22.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
