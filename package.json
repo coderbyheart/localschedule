@@ -38,7 +38,7 @@
     "ics": "3.13.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router-dom": "7.18.7"
+    "react-router-dom": "7.18.8"
   },
   "devDependencies": {
     "@bifravst/object-to-env": "8.0.1",
